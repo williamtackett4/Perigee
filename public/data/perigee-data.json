@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-04T14:55:46.028Z",
+  "generatedAt": "2026-12-05T15:41:44.602Z",
   "satelliteCensus": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-05",
     "source": "planet4589.org",
     "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
     "totalLaunchedEver": 13122,
-    "totalInOrbit": 11181,
-    "totalWorking": 11166,
-    "broadbandWorking": 10530,
+    "totalInOrbit": 11179,
+    "totalWorking": 11164,
+    "broadbandWorking": 10528,
     "dtcWorking": 636
   },
   "starshieldCensus": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-05",
     "source": "planet4589.org",
     "sourceUrl": "https://planet4589.org/space/con/stsh/stats.html",
     "totalLaunchedEver": 253,
@@ -19,7 +19,7 @@
     "totalWorking": 249
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-05",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
@@ -153,7 +153,7 @@
   "launchHistory": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "net": "2026-12-04T20:17:56Z",
+      "net": "2026-12-05T19:48:00Z",
       "name": "Falcon 9 Block 5 | NROL-132",
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
@@ -167,7 +167,7 @@
       "pad": "Space Launch Complex 40",
       "loc": "Cape Canaveral SFS, FL, USA",
       "rocket": "Falcon 9",
-      "status": "In Flight"
+      "status": "Success"
     },
     {
       "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
