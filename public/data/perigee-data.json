@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-05T15:41:44.602Z",
+  "generatedAt": "2026-12-06T15:43:24.986Z",
   "satelliteCensus": {
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-06",
     "source": "planet4589.org",
     "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
     "totalLaunchedEver": 13122,
-    "totalInOrbit": 11179,
-    "totalWorking": 11164,
-    "broadbandWorking": 10528,
+    "totalInOrbit": 11177,
+    "totalWorking": 11162,
+    "broadbandWorking": 10526,
     "dtcWorking": 636
   },
   "starshieldCensus": {
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-06",
     "source": "planet4589.org",
     "sourceUrl": "https://planet4589.org/space/con/stsh/stats.html",
-    "totalLaunchedEver": 253,
-    "totalInOrbit": 249,
-    "totalWorking": 249
+    "totalLaunchedEver": 275,
+    "totalInOrbit": 271,
+    "totalWorking": 271
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-06",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
@@ -153,12 +153,12 @@
   "launchHistory": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "net": "2026-12-05T19:48:00Z",
+      "net": "2026-12-05T21:00:00Z",
       "name": "Falcon 9 Block 5 | NROL-132",
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
       "rocket": "Falcon 9",
-      "status": "Go"
+      "status": "Success"
     },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
