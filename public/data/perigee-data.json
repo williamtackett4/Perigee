@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-07T19:44:03.331Z",
+  "generatedAt": "2026-12-08T18:36:11.647Z",
   "satelliteCensus": {
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-08",
     "source": "planet4589.org",
     "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
     "totalLaunchedEver": 13122,
-    "totalInOrbit": 11177,
-    "totalWorking": 11162,
-    "broadbandWorking": 10526,
+    "totalInOrbit": 11171,
+    "totalWorking": 11156,
+    "broadbandWorking": 10520,
     "dtcWorking": 636
   },
   "starshieldCensus": {
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-08",
     "source": "planet4589.org",
     "sourceUrl": "https://planet4589.org/space/con/stsh/stats.html",
     "totalLaunchedEver": 275,
@@ -19,7 +19,7 @@
     "totalWorking": 271
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-08",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
@@ -158,7 +158,7 @@
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
       "rocket": "Falcon 9",
-      "status": "Deployed"
+      "status": "Success"
     },
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
