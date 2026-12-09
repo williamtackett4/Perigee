@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:36:11.647Z",
+  "generatedAt": "2026-12-09T21:09:34.386Z",
   "satelliteCensus": {
     "asOf": "2026-12-08",
     "source": "planet4589.org",
@@ -19,7 +19,7 @@
     "totalWorking": 271
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
@@ -145,12 +145,21 @@
     },
     {
       "year": 2026,
-      "internal": 86,
-      "customer": 46,
+      "internal": 85,
+      "customer": 47,
       "confidence": "live"
     }
   ],
   "launchHistory": [
+    {
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "net": "2026-12-10T14:00:00Z",
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA",
+      "rocket": "Falcon 9",
+      "status": "Go"
+    },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "net": "2026-12-07T15:50:00Z",
@@ -1039,15 +1048,6 @@
       "name": "Falcon 9 Block 5 | Starlink Group 10-62",
       "pad": "Space Launch Complex 40",
       "loc": "Cape Canaveral SFS, FL, USA",
-      "rocket": "Falcon 9",
-      "status": "Success"
-    },
-    {
-      "id": "1ca3ea18-b25b-4aad-9f6a-60a6434a8fa7",
-      "net": "2026-03-20T21:51:49Z",
-      "name": "Falcon 9 Block 5 | Starlink Group 17-15",
-      "pad": "Space Launch Complex 4E",
-      "loc": "Vandenberg SFB, CA, USA",
       "rocket": "Falcon 9",
       "status": "Success"
     },
