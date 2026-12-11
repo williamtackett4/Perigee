@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:53:31.137Z",
+  "generatedAt": "2026-12-11T23:37:29.110Z",
   "satelliteCensus": {
     "asOf": "2026-12-08",
     "source": "planet4589.org",
@@ -19,7 +19,7 @@
     "totalWorking": 271
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-11",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
@@ -158,7 +158,7 @@
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
       "rocket": "Falcon 9",
-      "status": "Go"
+      "status": "Success"
     },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
