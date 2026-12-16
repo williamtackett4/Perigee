@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:55:43.448Z",
+  "generatedAt": "2026-12-16T02:23:55.363Z",
   "satelliteCensus": {
     "asOf": "2026-12-14",
     "source": "planet4589.org",
@@ -19,7 +19,7 @@
     "totalWorking": 272
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
@@ -145,12 +145,21 @@
     },
     {
       "year": 2026,
-      "internal": 86,
-      "customer": 48,
+      "internal": 85,
+      "customer": 49,
       "confidence": "live"
     }
   ],
   "launchHistory": [
+    {
+      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+      "net": "2026-12-17T02:21:00Z",
+      "name": "Falcon 9 Block 5 | USSF-491",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA",
+      "rocket": "Falcon 9",
+      "status": "Go"
+    },
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
       "net": "2026-12-14T02:10:58Z",
@@ -1037,15 +1046,6 @@
       "id": "fd4ba54a-df30-4318-a79b-2f9d6a38acc5",
       "net": "2026-03-30T11:02:00Z",
       "name": "Falcon 9 Block 5 | Transporter 16 (Dedicated SSO Rideshare)",
-      "pad": "Space Launch Complex 4E",
-      "loc": "Vandenberg SFB, CA, USA",
-      "rocket": "Falcon 9",
-      "status": "Success"
-    },
-    {
-      "id": "37dd4870-43df-4a28-9d14-0e088ddc1d2a",
-      "net": "2026-03-26T23:03:19Z",
-      "name": "Falcon 9 Block 5 | Starlink Group 17-17",
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
       "rocket": "Falcon 9",
