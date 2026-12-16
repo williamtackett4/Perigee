@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:23:55.363Z",
+  "generatedAt": "2026-12-16T17:18:37.481Z",
   "satelliteCensus": {
     "asOf": "2026-12-14",
     "source": "planet4589.org",
@@ -153,7 +153,7 @@
   "launchHistory": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "net": "2026-12-17T02:21:00Z",
+      "net": "2026-12-17T02:25:37Z",
       "name": "Falcon 9 Block 5 | USSF-491",
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
