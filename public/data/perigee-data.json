@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:18:37.481Z",
+  "generatedAt": "2026-12-17T13:14:15.791Z",
   "satelliteCensus": {
     "asOf": "2026-12-14",
     "source": "planet4589.org",
@@ -19,7 +19,7 @@
     "totalWorking": 272
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
@@ -153,12 +153,12 @@
   "launchHistory": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "net": "2026-12-17T02:25:37Z",
+      "net": "2026-12-17T06:19:16Z",
       "name": "Falcon 9 Block 5 | USSF-491",
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
       "rocket": "Falcon 9",
-      "status": "Go"
+      "status": "Success"
     },
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
