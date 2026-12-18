@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:14:15.791Z",
+  "generatedAt": "2026-12-18T12:52:57.518Z",
   "satelliteCensus": {
     "asOf": "2026-12-14",
     "source": "planet4589.org",
@@ -19,7 +19,7 @@
     "totalWorking": 272
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
@@ -139,18 +139,27 @@
     },
     {
       "year": 2025,
-      "internal": 124,
+      "internal": 123,
       "customer": 43,
       "confidence": "live"
     },
     {
       "year": 2026,
       "internal": 85,
-      "customer": 49,
+      "customer": 50,
       "confidence": "live"
     }
   ],
   "launchHistory": [
+    {
+      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+      "net": "2026-12-19T08:53:00Z",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+      "pad": "Space Launch Complex 40",
+      "loc": "Cape Canaveral SFS, FL, USA",
+      "rocket": "Falcon 9",
+      "status": "Go"
+    },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "net": "2026-12-17T06:19:16Z",
@@ -1939,15 +1948,6 @@
       "name": "Falcon 9 Block 5 | Starlink Group 10-11",
       "pad": "Launch Complex 39A",
       "loc": "Kennedy Space Center, FL, USA",
-      "rocket": "Falcon 9",
-      "status": "Success"
-    },
-    {
-      "id": "1ba21ab5-9f23-4709-bf78-991831aee638",
-      "net": "2025-08-27T11:10:40Z",
-      "name": "Falcon 9 Block 5 | Starlink Group 10-56",
-      "pad": "Space Launch Complex 40",
-      "loc": "Cape Canaveral SFS, FL, USA",
       "rocket": "Falcon 9",
       "status": "Success"
     },
