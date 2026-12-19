@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:52:57.518Z",
+  "generatedAt": "2026-12-19T12:18:24.428Z",
   "satelliteCensus": {
     "asOf": "2026-12-14",
     "source": "planet4589.org",
@@ -19,7 +19,7 @@
     "totalWorking": 272
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-19",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
@@ -153,12 +153,12 @@
   "launchHistory": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "net": "2026-12-19T08:53:00Z",
+      "net": "2026-12-19T11:18:00Z",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
       "pad": "Space Launch Complex 40",
       "loc": "Cape Canaveral SFS, FL, USA",
       "rocket": "Falcon 9",
-      "status": "Go"
+      "status": "In Flight"
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
