@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:18:24.428Z",
+  "generatedAt": "2026-12-20T12:26:15.078Z",
   "satelliteCensus": {
     "asOf": "2026-12-14",
     "source": "planet4589.org",
@@ -19,7 +19,7 @@
     "totalWorking": 272
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-20",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
@@ -122,7 +122,7 @@
     {
       "year": 2022,
       "internal": 34,
-      "customer": 27,
+      "customer": 28,
       "confidence": "live"
     },
     {
@@ -145,12 +145,30 @@
     },
     {
       "year": 2026,
-      "internal": 85,
+      "internal": 87,
       "customer": 50,
       "confidence": "live"
     }
   ],
   "launchHistory": [
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "net": "2026-12-20T21:00:00Z",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "pad": "Orbital Launch Pad 2",
+      "loc": "SpaceX Starbase, TX, USA",
+      "rocket": "Starship",
+      "status": "Go"
+    },
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "net": "2026-12-20T20:59:29Z",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA",
+      "rocket": "Falcon 9",
+      "status": "Go"
+    },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "net": "2026-12-19T11:18:00Z",
@@ -158,7 +176,7 @@
       "pad": "Space Launch Complex 40",
       "loc": "Cape Canaveral SFS, FL, USA",
       "rocket": "Falcon 9",
-      "status": "In Flight"
+      "status": "Success"
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -1019,6 +1037,15 @@
       "id": "f6c9396f-5f02-49e6-a847-83e4c774e0e9",
       "net": "2026-04-11T05:04:19Z",
       "name": "Falcon 9 Block 5 | Starlink Group 17-21",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA",
+      "rocket": "Falcon 9",
+      "status": "Success"
+    },
+    {
+      "id": "becc7e9c-72cc-4eb5-a638-1af4491a5729",
+      "net": "2026-04-07T02:50:39Z",
+      "name": "Falcon 9 Block 5 | Starlink Group 17-35",
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
       "rocket": "Falcon 9",
@@ -1912,6 +1939,15 @@
       "name": "Falcon 9 Block 5 | Starlink Group 10-22",
       "pad": "Space Launch Complex 40",
       "loc": "Cape Canaveral SFS, FL, USA",
+      "rocket": "Falcon 9",
+      "status": "Success"
+    },
+    {
+      "id": "3628175d-948d-4eaa-80d2-10532869d5d0",
+      "net": "2025-09-03T03:51:26Z",
+      "name": "Falcon 9 Block 5 | Starlink Group 17-8",
+      "pad": "Space Launch Complex 4E",
+      "loc": "Vandenberg SFB, CA, USA",
       "rocket": "Falcon 9",
       "status": "Success"
     },
@@ -2839,15 +2875,6 @@
       "name": "Falcon 9 Block 5 | Starlink Group 11-8",
       "pad": "Space Launch Complex 4E",
       "loc": "Vandenberg SFB, CA, USA",
-      "rocket": "Falcon 9",
-      "status": "Success"
-    },
-    {
-      "id": "626c9bf7-261d-4acb-9031-4d80ae271678",
-      "net": "2025-01-21T05:24:50Z",
-      "name": "Falcon 9 Block 5 | Starlink Group 13-1",
-      "pad": "Launch Complex 39A",
-      "loc": "Kennedy Space Center, FL, USA",
       "rocket": "Falcon 9",
       "status": "Success"
     },
@@ -4625,6 +4652,15 @@
       "status": "Success"
     },
     {
+      "id": "c407b340-49e6-447a-b872-8441618f0ec7",
+      "net": "2023-07-24T00:50:30Z",
+      "name": "Falcon 9 Block 5 | Starlink Group 6-6",
+      "pad": "Space Launch Complex 40",
+      "loc": "Cape Canaveral SFS, FL, USA",
+      "rocket": "Falcon 9",
+      "status": "Success"
+    },
+    {
       "id": "9e94b0b7-d88b-4cdf-9793-acdec5850613",
       "net": "2023-07-20T04:09:30Z",
       "name": "Falcon 9 Block 5 | Starlink Group 6-15",
@@ -4637,15 +4673,6 @@
       "id": "885ceb2a-bdf3-427b-9e98-ecfbd04d4e01",
       "net": "2023-07-16T03:50:00Z",
       "name": "Falcon 9 Block 5 | Starlink Group 5-15",
-      "pad": "Space Launch Complex 40",
-      "loc": "Cape Canaveral SFS, FL, USA",
-      "rocket": "Falcon 9",
-      "status": "Success"
-    },
-    {
-      "id": "6f4ed2b9-918d-44e3-a8a9-cfdafc8cf8ce",
-      "net": "2023-07-10T03:58:50Z",
-      "name": "Falcon 9 Block 5 | Starlink Group 6-5",
       "pad": "Space Launch Complex 40",
       "loc": "Cape Canaveral SFS, FL, USA",
       "rocket": "Falcon 9",
@@ -5512,6 +5539,15 @@
       "name": "Falcon 9 Block 5 | Axiom Space Mission 1",
       "pad": "Launch Complex 39A",
       "loc": "Kennedy Space Center, FL, USA",
+      "rocket": "Falcon 9",
+      "status": "Success"
+    },
+    {
+      "id": "335acce9-a35c-436c-9a22-a2505f20957f",
+      "net": "2022-04-01T16:24:17Z",
+      "name": "Falcon 9 Block 5 | Transporter 4 (Dedicated SSO Rideshare)",
+      "pad": "Space Launch Complex 40",
+      "loc": "Cape Canaveral SFS, FL, USA",
       "rocket": "Falcon 9",
       "status": "Success"
     },
