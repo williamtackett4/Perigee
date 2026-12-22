@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-21T15:32:30.212Z",
+  "generatedAt": "2026-12-22T14:10:03.217Z",
   "satelliteCensus": {
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-21",
     "source": "planet4589.org",
     "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
     "totalLaunchedEver": 13122,
-    "totalInOrbit": 11153,
-    "totalWorking": 11138,
-    "broadbandWorking": 10502,
+    "totalInOrbit": 11141,
+    "totalWorking": 11122,
+    "broadbandWorking": 10486,
     "dtcWorking": 636
   },
   "starshieldCensus": {
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-21",
     "source": "planet4589.org",
     "sourceUrl": "https://planet4589.org/space/con/stsh/stats.html",
     "totalLaunchedEver": 276,
@@ -19,7 +19,7 @@
     "totalWorking": 272
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
@@ -153,12 +153,12 @@
   "launchHistory": [
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "net": "2026-12-21T21:01:35Z",
+      "net": "2026-12-21T21:13:57Z",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "pad": "Orbital Launch Pad 2",
       "loc": "SpaceX Starbase, TX, USA",
       "rocket": "Starship",
-      "status": "Go"
+      "status": "Deployed"
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
