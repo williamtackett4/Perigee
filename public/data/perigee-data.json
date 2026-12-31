@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:25:55.722Z",
+  "generatedAt": "2026-12-31T14:37:55.946Z",
   "satelliteCensus": {
     "asOf": "2026-12-28",
     "source": "planet4589.org",
@@ -19,7 +19,7 @@
     "totalWorking": 272
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-30",
+    "asOf": "2026-12-31",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
