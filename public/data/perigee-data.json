@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-31T14:37:55.946Z",
+  "generatedAt": "2027-01-01T15:01:31.138Z",
   "satelliteCensus": {
-    "asOf": "2026-12-28",
+    "asOf": "2027-01-01",
     "source": "planet4589.org",
     "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
     "totalLaunchedEver": 13173,
-    "totalInOrbit": 11185,
-    "totalWorking": 11167,
-    "broadbandWorking": 10531,
+    "totalInOrbit": 11147,
+    "totalWorking": 11125,
+    "broadbandWorking": 10489,
     "dtcWorking": 636
   },
   "starshieldCensus": {
-    "asOf": "2026-12-28",
+    "asOf": "2027-01-01",
     "source": "planet4589.org",
     "sourceUrl": "https://planet4589.org/space/con/stsh/stats.html",
     "totalLaunchedEver": 276,
@@ -19,7 +19,7 @@
     "totalWorking": 272
   },
   "boosterSnapshot": {
-    "asOf": "2026-12-31",
+    "asOf": "2027-01-01",
     "recordSerial": "B1067",
     "recordFlights": 37,
     "operationalCount": 22,
